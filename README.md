@@ -11,4 +11,3 @@ The project demonstrates an end-to-end data analysis workflow, including:
 - Exploratory Data Analysis (EDA)
 - Pivot Table Analysis
 - Dashboard Development
-- Business Insight Generation
